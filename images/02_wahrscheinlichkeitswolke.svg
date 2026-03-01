@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <text x="60" y="70" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#111827">Warum keine feste Kreisbahn?</text>
+  <text x="60" y="115" font-family="Arial, sans-serif" font-size="24" fill="#374151">Elektronen werden als Wahrscheinlichkeitswolke beschrieben, nicht als Mini-Planet mit exakter Bahn.</text>
+
+  <rect x="70" y="160" width="500" height="460" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="95" y="205" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#1e3a8a">Altes Bahn-Bild (zu einfach)</text>
+  <circle cx="320" cy="400" r="20" fill="#111827"/>
+  <circle cx="320" cy="400" r="130" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <circle cx="450" cy="400" r="12" fill="#2563eb"/>
+  <text x="95" y="545" font-family="Arial, sans-serif" font-size="22" fill="#1f2937">Ort des Elektrons wäre hier jederzeit eindeutig.</text>
+
+  <rect x="630" y="160" width="500" height="460" rx="16" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+  <text x="655" y="205" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#14532d">Orbital-Bild (modern)</text>
+  <circle cx="880" cy="400" r="20" fill="#111827"/>
+
+  <circle cx="880" cy="400" r="170" fill="#22c55e" fill-opacity="0.08"/>
+  <circle cx="880" cy="400" r="130" fill="#22c55e" fill-opacity="0.14"/>
+  <circle cx="880" cy="400" r="95" fill="#22c55e" fill-opacity="0.22"/>
+  <circle cx="880" cy="400" r="60" fill="#22c55e" fill-opacity="0.32"/>
+
+  <text x="655" y="545" font-family="Arial, sans-serif" font-size="22" fill="#1f2937">Dichtere Bereiche = höhere Aufenthaltswahrscheinlichkeit.</text>
+
+  <rect x="60" y="640" width="1080" height="40" rx="8" fill="#f3f4f6"/>
+  <text x="80" y="667" font-family="Arial, sans-serif" font-size="22" fill="#111827">Merksatz: Nicht "Wo ist es genau?", sondern "Wo ist es wahrscheinlich?"</text>
+</svg>

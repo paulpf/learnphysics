@@ -1,0 +1,182 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1400" height="800" fill="#f9f9f9"/>
+  
+  <!-- Title -->
+  <text x="700" y="40" font-size="32" font-weight="bold" text-anchor="middle" fill="#333">
+    Doppelspalt-Experiment: Interferenzmuster
+  </text>
+  
+  <!-- Left section: Electron/Light source -->
+  <g id="source">
+    <!-- Source label -->
+    <text x="80" y="120" font-size="18" font-weight="bold" fill="#333">Quelle</text>
+    <text x="80" y="145" font-size="14" fill="#666">(Elektron oder Licht)</text>
+    
+    <!-- Circle representing source -->
+    <circle cx="100" cy="250" r="30" fill="#4CAF50" stroke="#2E7D32" stroke-width="3"/>
+    <text x="100" y="258" font-size="24" font-weight="bold" text-anchor="middle" fill="white">e⁻</text>
+  </g>
+  
+  <!-- Middle section: Two slits -->
+  <g id="slits">
+    <!-- Barrier -->
+    <rect x="320" y="100" width="40" height="700" fill="#333" stroke="#000" stroke-width="2"/>
+    
+    <!-- Top slit -->
+    <rect x="320" y="200" width="40" height="80" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+    <text x="430" y="245" font-size="14" fill="#333">Spalt 1</text>
+    
+    <!-- Bottom slit -->
+    <rect x="320" y="520" width="40" height="80" fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+    <text x="430" y="565" font-size="14" fill="#333">Spalt 2</text>
+    
+    <!-- Label -->
+    <text x="360" y="450" font-size="18" font-weight="bold" text-anchor="middle" fill="#333">Doppelspalt</text>
+  </g>
+  
+  <!-- Wave propagation from source to slits -->
+  <g id="waves-to-slits" stroke="#4CAF50" stroke-width="2" fill="none" opacity="0.6">
+    <!-- Top curved path -->
+    <path d="M 130 250 Q 200 200, 320 240"/>
+    <!-- Bottom curved path -->
+    <path d="M 130 250 Q 200 300, 320 560"/>
+  </g>
+  
+  <!-- Wave propagation from slits to screen -->
+  <g id="waves-from-slits" stroke="#1976d2" stroke-width="2" fill="none" opacity="0.7">
+    <!-- From top slit -->
+    <path d="M 360 240 Q 500 150, 650 180" stroke="#FF6B6B"/>
+    <path d="M 360 240 Q 500 300, 650 680" stroke="#FF6B6B"/>
+    
+    <!-- From bottom slit -->
+    <path d="M 360 560 Q 500 450, 650 180" stroke="#4169E1"/>
+    <path d="M 360 560 Q 500 650, 650 680" stroke="#4169E1"/>
+  </g>
+  
+  <!-- Detection screen -->
+  <g id="screen">
+    <rect x="650" y="100" width="30" height="700" fill="#555" stroke="#000" stroke-width="2"/>
+    <text x="720" y="450" font-size="18" font-weight="bold" fill="#333" text-anchor="start">Detektions-</text>
+    <text x="720" y="475" font-size="18" font-weight="bold" fill="#333" text-anchor="start">schirm</text>
+  </g>
+  
+  <!-- Interference pattern on screen -->
+  <g id="interference-pattern">
+    <!-- Description label -->
+    <text x="850" y="120" font-size="16" font-weight="bold" fill="#333">Beobachtetes Muster:</text>
+    
+    <!-- Bright and dark bands -->
+    <!-- Bright band 1 (top) -->
+    <rect x="650" y="110" width="30" height="40" fill="#FFEB3B" opacity="0.8"/>
+    <text x="700" y="135" font-size="12" fill="#333">hell (konstruktive Interferenz)</text>
+    
+    <!-- Dark band 1 -->
+    <rect x="650" y="150" width="30" height="35" fill="#333" opacity="0.8"/>
+    
+    <!-- Bright band 2 (center) -->
+    <rect x="650" y="185" width="30" height="50" fill="#FFD700" opacity="0.9"/>
+    <text x="700" y="215" font-size="12" font-weight="bold" fill="#333">HELLSTE STELLE</text>
+    
+    <!-- Dark band 2 -->
+    <rect x="650" y="235" width="30" height="35" fill="#333" opacity="0.8"/>
+    
+    <!-- Bright band 3 -->
+    <rect x="650" y="270" width="30" height="40" fill="#FFEB3B" opacity="0.8"/>
+    
+    <!-- Dark band 3 -->
+    <rect x="650" y="310" width="30" height="35" fill="#333" opacity="0.8"/>
+    
+    <!-- Bright band 4 -->
+    <rect x="650" y="345" width="30" height="35" fill="#FFB300" opacity="0.7"/>
+    
+    <!-- Mirror pattern (symmetrical) -->
+    <!-- Dark band -->
+    <rect x="650" y="380" width="30" height="35" fill="#333" opacity="0.8"/>
+    
+    <!-- Bright band -->
+    <rect x="650" y="415" width="30" height="40" fill="#FFB300" opacity="0.7"/>
+    
+    <!-- Dark band -->
+    <rect x="650" y="455" width="30" height="35" fill="#333" opacity="0.8"/>
+    
+    <!-- Bright band -->
+    <rect x="650" y="490" width="30" height="35" fill="#FFEB3B" opacity="0.8"/>
+    
+    <!-- Dark band -->
+    <rect x="650" y="525" width="30" height="35" fill="#333" opacity="0.8"/>
+    
+    <!-- Bright band -->
+    <rect x="650" y="560" width="30" height="50" fill="#FFD700" opacity="0.9"/>
+    
+    <!-- Dark band -->
+    <rect x="650" y="610" width="30" height="35" fill="#333" opacity="0.8"/>
+    
+    <!-- Bright band -->
+    <rect x="650" y="645" width="30" height="40" fill="#FFEB3B" opacity="0.8"/>
+    
+    <!-- Dark band (bottom) -->
+    <rect x="650" y="685" width="30" height="45" fill="#333" opacity="0.8"/>
+  </g>
+  
+  <!-- Explanation arrows and text -->
+  <g id="explanation">
+    <!-- Arrow pointing to bright area -->
+    <line x1="720" y1="215" x2="820" y2="215" stroke="#FF6B6B" stroke-width="2" marker-end="url(#arrowred)"/>
+    <text x="830" y="220" font-size="13" fill="#FF6B6B" font-weight="bold">
+      Wellen verstärken
+    </text>
+    <text x="830" y="237" font-size="12" fill="#666">
+      sich gegenseitig
+    </text>
+    
+    <!-- Arrow pointing to dark area -->
+    <line x1="720" y1="150" x2="820" y2="150" stroke="#4169E1" stroke-width="2" marker-end="url(#arrowblue)"/>
+    <text x="830" y="155" font-size="13" fill="#4169E1" font-weight="bold">
+      Wellen löschen
+    </text>
+    <text x="830" y="172" font-size="12" fill="#666">
+      sich aus
+    </text>
+  </g>
+  
+  <!-- Key insight box -->
+  <g id="insight-box">
+    <rect x="900" y="550" width="450" height="200" fill="#fff3e0" stroke="#FF9800" stroke-width="2" rx="8"/>
+    <text x="920" y="580" font-size="16" font-weight="bold" fill="#E65100">
+      Wichtig: Nur Wellen erzeugen dieses Muster!
+    </text>
+    
+    <text x="920" y="610" font-size="13" fill="#333">
+      ✓ Ein einzelnes Teilchen könnte NICHT durch
+    </text>
+    <text x="940" y="630" font-size="13" fill="#333">
+      beide Spalte gleichzeitig gehen.
+    </text>
+    
+    <text x="920" y="655" font-size="13" fill="#333">
+      ✓ Nur eine Welle kann sich überlagern und
+    </text>
+    <text x="940" y="675" font-size="13" fill="#333">
+      Interferenzmuster erzeugen.
+    </text>
+    
+    <text x="920" y="700" font-size="13" fill="#333">
+      ✓ Das Elektron verhält sich ALSO wie eine Welle!
+    </text>
+    
+    <text x="920" y="720" font-size="12" fill="#666" font-style="italic">
+      → Das ist der Beweis für Wellennatur.
+    </text>
+  </g>
+  
+  <!-- Arrow marker definitions -->
+  <defs>
+    <marker id="arrowred" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#FF6B6B"/>
+    </marker>
+    <marker id="arrowblue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4169E1"/>
+    </marker>
+  </defs>
+</svg>
